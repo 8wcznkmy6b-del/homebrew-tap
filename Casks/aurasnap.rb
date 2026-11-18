@@ -1,6 +1,6 @@
 cask "aurasnap" do
-  version "3.2.152"
-  sha256 "95f24314a3148393b198d5475c0827314db7bd5e47f11f96b1713fac7eee2f23"
+  version "3.2.156"
+  sha256 "748e3e1d9a3159d4ff880978e75861e62d5d5b11adc7f7822f9489e51b07ee49"
 
   url "https://github.com/8wcznkmy6b-del/AuraSnap-PB/releases/download/v#{version}/AuraSnap-#{version}.dmg"
   name "AuraSnap"
